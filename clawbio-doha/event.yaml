@@ -1,0 +1,69 @@
+event:
+  name: 'Agents for Precision Health: a ClawBio Hackathon in Doha'
+  kind: hackathon
+page:
+  eyebrow: Attendee Setup Guide
+  heading: Get ready for the labs
+  intro: 'A few quick steps: create a Brev account, add your hackathon credits, and launch the hands-on
+    labs. This takes about five minutes.'
+  resources_intro: Keep building after the hackathon. These open-source NVIDIA blueprints and toolkits
+    are a great place to go deeper.
+  footer: Need help? Flag down a hackathon facilitator — we're here to get you running.
+brev_url: https://brev.nvidia.com/
+credits:
+  amount: ''
+  expires: ''
+  code_format: ''
+labs:
+- title: Run Qwen3.6-27B-FP8 on 1×RTX Pro 6000
+  url: https://brev.nvidia.com/launchable/deploy?launchableID=env-3GPBDpmGQwKUiQ5VlxpmA19yKEH
+  description: Run Qwen on a GPU instance. If no RTX Pro 6000 capacity is available, search for "Qwen"
+    in the launchables tab for other GPU instance options.
+resources:
+- eyebrow: Agent skills and tools
+  title: BioNeMo Agent Toolkit
+  links:
+  - label: Blog Post
+    url: https://developer.nvidia.com/blog/build-an-ai-scientist-for-life-science-discovery-with-nvidia-bionemo-agent-toolkit/
+    primary: true
+  - label: GitHub Repo
+    url: https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit
+- eyebrow: Genomics AI Blueprint
+  title: Genomics Analysis with Parabricks
+  links:
+  - label: Parabricks Docs
+    url: https://docs.nvidia.com/clara/parabricks
+    primary: true
+  - label: GitHub Repo
+    url: https://github.com/NVIDIA-AI-Blueprints/genomics-analysis/tree/main
+- eyebrow: Single Cell Analysis AI Blueprint
+  title: Single-Cell Analysis with RAPIDS Single Cell
+  links:
+  - label: RAPIDS Single Cell Docs
+    url: https://rapids-singlecell.readthedocs.io/en/latest/
+    primary: true
+  - label: GitHub Repo
+    url: https://github.com/NVIDIA-AI-Blueprints/single-cell-analysis-blueprint
+- eyebrow: Publication data, models, and tools
+  title: NVIDIA BioNeMo GitHub Organization
+  links:
+  - label: GitHub Org
+    url: https://github.com/NVIDIA-BioNeMo
+- eyebrow: Recipes
+  title: NVIDIA BioNeMo Recipes
+  links:
+  - label: BioNeMo Recipes Docs
+    url: https://docs.nvidia.com/bionemo-framework/latest/main/recipes/
+    primary: true
+  - label: GitHub Repo
+    url: https://github.com/NVIDIA-BioNeMo/bionemo-recipes
+coupons:
+  codes: codes/clawbio-doha-codes.xlsx
+  code_pattern: ''
+  title: 'Agents for Precision Health: a ClawBio Hackathon in Doha'
+  subtitle: ''
+  url: https://nvidia.github.io/digital-biology-examples/clawbio-doha/
+  url_label: ''
+  columns: 2
+  rows: 4
+  margin_in: 0.4
